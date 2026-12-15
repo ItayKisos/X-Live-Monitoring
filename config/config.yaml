@@ -1,0 +1,118 @@
+taxonomy_version: v2.0
+hashtag_taxonomy:
+  politics:
+    domain:
+    - Politics
+    - Government
+    - Elections
+    topic:
+    - Democracy
+    - Immigration
+    - POTUS
+    entity: []
+  sports:
+    domain:
+    - Sports
+    - Football
+    - Basketball
+    topic:
+    - NBA
+    - PremierLeague
+    - Formula1
+    entity: []
+  technology:
+    domain:
+    - Technology
+    - Engineering
+    - Startup
+    topic:
+    - ArtificialIntelligence
+    - CyberSecurity
+    - OpenAI
+    entity: []
+  health:
+    domain:
+    - Health
+    - Medicine
+    - Healthcare
+    topic:
+    - MentalHealth
+    - Vaccines
+    - CancerResearch
+    entity: []
+  economy:
+    domain:
+    - Economy
+    - Finance
+    - Business
+    topic:
+    - Inflation
+    - StockMarket
+    - Bitcoin
+    entity: []
+hashtags:
+- Politics
+- Government
+- Elections
+- Democracy
+- Immigration
+- POTUS
+- Sports
+- Football
+- Basketball
+- NBA
+- PremierLeague
+- Formula1
+- Technology
+- Engineering
+- Startup
+- ArtificialIntelligence
+- CyberSecurity
+- OpenAI
+- Health
+- Medicine
+- Healthcare
+- MentalHealth
+- Vaccines
+- CancerResearch
+- Economy
+- Finance
+- Business
+- Inflation
+- StockMarket
+- Bitcoin
+users: []
+profile_users: []
+follow_targets: []
+output_dir: data/raw
+chrome_debug_address: 127.0.0.1:9222
+max_tweets_per_query: 30
+max_follow_users: 100
+hashtag_batch_size: 3
+monitor_interval_seconds: 210
+x_id_enrichment_enabled: false
+post_changes_worker_enabled: true
+post_changes_worker_interval_seconds: 210
+scrape_user_posts: true
+scrape_hashtag_posts: true
+scrape_user_reposts: false
+user_reposts_max_tweets: 30
+max_comments_per_post: 100
+max_post_checks_per_cycle: 20
+profile_all_clustered_users: true
+profile_discovery_min_daily_posts: 3
+analysis_jobs:
+  chameleon_interval_seconds: 3600
+  network_interval_seconds: 21600
+  coordination_interval_seconds: 21600
+db:
+  enabled: true
+  url: mysql+pymysql://xuser:xpass@127.0.0.1:3306/x_scraper_live
+  table_suffix: live
+discovery:
+  chrome_debug_address: 127.0.0.1:9222
+  sleep_between_profiles: 8
+change_check_first_days: 1
+change_check_early_days: 7
+change_check_late_days: 30
+parallel_tabs: 2

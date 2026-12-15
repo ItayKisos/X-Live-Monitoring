@@ -1,0 +1,14 @@
+{
+  "artifact": "fig3_risk_tiers",
+  "cutoff_utc": "2026-04-22T16:58:33.552108+00:00",
+  "extras": {
+    "min_users": 3
+  },
+  "git_dirty": true,
+  "git_sha": "7fef20bcd0fa94687e83964e5f6d3b589c12a39d",
+  "sources": {
+    "label_classes_plotted": 6,
+    "total_users": 113
+  },
+  "taxonomy_version": "v1.0"
+}

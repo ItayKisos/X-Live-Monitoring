@@ -1,0 +1,22 @@
+{
+  "fleiss_kappa": NaN,
+  "fleiss_n_subjects": 0,
+  "pairwise": [],
+  "provenance": {
+    "artifact": "table1_iaa",
+    "cutoff_utc": "2026-04-22T16:48:32.259983+00:00",
+    "extras": {
+      "round": "all"
+    },
+    "git_dirty": true,
+    "git_sha": "7fef20bcd0fa94687e83964e5f6d3b589c12a39d",
+    "sources": {
+      "fleiss_subjects": 0,
+      "pairs_computed": 0,
+      "reviewers": 0
+    },
+    "taxonomy_version": "v1.0"
+  },
+  "reviewers": [],
+  "round": null
+}

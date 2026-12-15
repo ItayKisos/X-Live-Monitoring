@@ -1,0 +1,12 @@
+{
+  "artifact": "table3_ablation",
+  "cutoff_utc": "2026-04-22T16:48:32.730255+00:00",
+  "extras": {},
+  "git_dirty": true,
+  "git_sha": "7fef20bcd0fa94687e83964e5f6d3b589c12a39d",
+  "sources": {
+    "signals": 18,
+    "users": 0
+  },
+  "taxonomy_version": "v1.0"
+}

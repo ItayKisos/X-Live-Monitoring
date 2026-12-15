@@ -1,0 +1,32 @@
+# Fast test config — populates ALL tables quickly
+# Use: python main.py --config config/config-fast-test.yaml
+
+users:
+  - netanyahu
+  - itamarbengvir
+  - yairlapid
+
+hashtags:
+  - כנסת
+
+profile_users:
+  - netanyahu
+  - itamarbengvir
+  - yairlapid
+  - gantzbe
+  - AvigdorLiberman
+  - elonmusk
+
+output_dir: data/raw
+chrome_debug_address: "127.0.0.1:9222"
+max_tweets_per_query: 5
+monitor_interval_seconds: 60
+scrape_user_posts: true
+scrape_hashtag_posts: true
+max_comments_per_post: 0
+max_post_checks_per_cycle: 6
+parallel_tabs: 3
+db:
+  enabled: true
+  url: mysql+pymysql://xuser:xpass@127.0.0.1:3306/x_scraper_live
+  table_suffix: live

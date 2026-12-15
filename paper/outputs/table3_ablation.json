@@ -1,0 +1,142 @@
+{
+  "provenance": {
+    "artifact": "table3_ablation",
+    "cutoff_utc": "2026-04-22T16:48:32.730255+00:00",
+    "extras": {},
+    "git_dirty": true,
+    "git_sha": "7fef20bcd0fa94687e83964e5f6d3b589c12a39d",
+    "sources": {
+      "signals": 18,
+      "users": 0
+    },
+    "taxonomy_version": "v1.0"
+  },
+  "rows": [
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "amplification_ring",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 15
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "chameleon_users",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 8
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "comment_campaigns",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 20
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "content_repetition",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 15
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "emotion_monotony",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 8
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "engagement_anomaly",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 15
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "frequent_username_changes",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 4
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "hashtag_stuffing",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 8
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "high_edit_delete_rate",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 4
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "high_hate_aggression",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 15
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "low_sentiment_variance",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 8
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "new_account_high_activity",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 15
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "posting_bursts",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 15
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "regular_posting_times",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 8
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "suspicious_follower_ratio",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 4
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "suspicious_username_pattern",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 4
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "temporal_coordination",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 15
+    },
+    {
+      "kendall_tau_vs_baseline": NaN,
+      "signal": "url_spam_ratio",
+      "tier_shifts": 0,
+      "users_triggered": 0,
+      "weight": 8
+    }
+  ]
+}

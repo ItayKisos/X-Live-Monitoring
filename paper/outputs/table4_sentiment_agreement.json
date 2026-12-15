@@ -1,0 +1,21 @@
+{
+  "confusion": {},
+  "provenance": {
+    "artifact": "table4_sentiment_agreement",
+    "cutoff_utc": "2026-04-22T16:48:33.128303+00:00",
+    "extras": {
+      "alt_model": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
+      "min_lang_n": 30,
+      "primary_model": "pysentimiento"
+    },
+    "git_dirty": true,
+    "git_sha": "7fef20bcd0fa94687e83964e5f6d3b589c12a39d",
+    "sources": {
+      "languages": 0,
+      "languages_reported": 0,
+      "overlap_tweets": 0
+    },
+    "taxonomy_version": "v1.0"
+  },
+  "rows": []
+}

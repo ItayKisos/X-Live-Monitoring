@@ -1,0 +1,36 @@
+# Example configuration for the Twitter monitoring project.
+
+# Hashtag taxonomy version — bump when `hashtags` / `hashtag_domains` change.
+# See paper/methodology/taxonomy-versioning.md for semantics.
+taxonomy_version: "v1.0"
+
+hashtags:
+  - exampletag
+users:
+  - example_user
+profile_users:
+  - example_user
+output_dir: data/raw
+chrome_debug_address: "127.0.0.1:9222"
+max_tweets_per_query: 50
+hashtag_batch_size: 3
+monitor_interval_seconds: 210
+# Dedicated intervals fall back to monitor_interval_seconds when omitted.
+hashtags_worker_enabled: true
+hashtags_worker_interval_seconds: 210
+users_worker_enabled: true
+users_worker_interval_seconds: 210
+# Defaults to enabled when db.enabled is true. Set false to disable it explicitly.
+# post_changes_worker_enabled: false
+post_changes_worker_interval_seconds: 210
+change_check_first_days: 1
+change_check_early_days: 7
+change_check_late_days: 30
+scrape_user_posts: true
+scrape_hashtag_posts: true
+max_comments_per_post: 500
+max_post_checks_per_cycle: 20
+db:
+  enabled: false
+  url: mysql+pymysql://xuser:xpass@127.0.0.1:3306/x_scraper_live
+  table_suffix: live
