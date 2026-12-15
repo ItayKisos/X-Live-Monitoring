@@ -1,0 +1,13 @@
+{
+  "artifact": "fig2_signal_distribution",
+  "cutoff_utc": "2026-04-22T16:58:14.788434+00:00",
+  "extras": {},
+  "git_dirty": true,
+  "git_sha": "7fef20bcd0fa94687e83964e5f6d3b589c12a39d",
+  "sources": {
+    "signals_plotted": 18,
+    "total_trigger_events": 0,
+    "users_with_triggers": 0
+  },
+  "taxonomy_version": "v1.0"
+}

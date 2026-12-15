@@ -1,0 +1,35 @@
+# Pinned dependencies for the candidate-clustering notebook.
+#
+# Goal: paper-grade reproducibility. The notebook header prints the
+# installed versions of each library plus the git SHA and
+# taxonomy_version, so a future reviewer can recreate the exact
+# environment that produced any saved model.
+#
+# Install with:
+#   python3 -m venv .venv-notebooks
+#   source .venv-notebooks/bin/activate
+#   pip install -r notebooks/requirements.txt
+
+# Data + DB
+pandas==3.0.2
+numpy==2.4.4
+SQLAlchemy==2.0.49
+PyMySQL==1.1.2
+pyyaml==6.0.3
+ruamel.yaml==0.18.10
+
+# ML
+scikit-learn==1.7.2
+hdbscan==0.8.43
+joblib==1.5.2
+scipy==1.17.1
+
+# Visualization
+plotly==6.3.1
+kaleido==1.1.0
+matplotlib==3.10.7
+
+# Notebook runtime
+jupyter==1.1.1
+jupyterlab==4.4.10
+ipywidgets==8.1.7

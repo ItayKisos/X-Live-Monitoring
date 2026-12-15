@@ -1,0 +1,86 @@
+[
+  {
+    "id": "truncation_prefix",
+    "prev": "Breaking news from the middle east",
+    "curr": "Breaking news from the middle",
+    "expected_category": "url_artifact",
+    "note": "Curr is a clean prefix of prev — canonical truncation."
+  },
+  {
+    "id": "truncation_ellipsis",
+    "prev": "Watch the full speech here\u2026",
+    "curr": "Watch the full speech here now live",
+    "expected_category": "url_artifact",
+    "note": "Ellipsis expansion on later render."
+  },
+  {
+    "id": "url_query_param_diff",
+    "prev": "Check this out: https://example.com/post?utm_source=abc",
+    "curr": "Check this out: https://example.com/post",
+    "expected_category": "url_artifact",
+    "note": "Identical copy, only URL query params stripped between renders."
+  },
+  {
+    "id": "url_protocol_diff",
+    "prev": "https://example.com/a very long path with stuff",
+    "curr": "http://example.com/a very long path with stuff",
+    "expected_category": "url_artifact",
+    "note": "Scheme swap only."
+  },
+  {
+    "id": "capture_tag_append",
+    "prev": "Mega rally tonight downtown",
+    "curr": "Mega rally tonight downtown #NYC @news",
+    "expected_category": "url_artifact",
+    "note": "Tag-append: curr is a clean prefix-extension of prev so the truncation detector wins. This matches the legacy API classifier's historical behaviour; is_capture_artifact is kept as a more specific reason code for edge cases where truncation doesn't trigger."
+  },
+  {
+    "id": "capture_mention_append",
+    "prev": "Press briefing starts in 10",
+    "curr": "Press briefing starts in 10 @PressSec",
+    "expected_category": "url_artifact",
+    "note": "Mention-append: same rationale as capture_tag_append."
+  },
+  {
+    "id": "translation_en_to_he",
+    "prev": "Israel announced new measures today",
+    "curr": "\u05d9\u05e9\u05e8\u05d0\u05dc \u05d4\u05db\u05e8\u05d9\u05d6\u05d4 \u05e6\u05e2\u05d3\u05d9\u05dd \u05d7\u05d3\u05e9\u05d9\u05dd \u05d4\u05d9\u05d5\u05dd",
+    "expected_category": "translation_artifact",
+    "note": "English → Hebrew swap, high-level meaning preserved."
+  },
+  {
+    "id": "translation_he_to_en",
+    "prev": "\u05e4\u05d2\u05d9\u05e9\u05d4 \u05d7\u05e9\u05d5\u05d1\u05d4 \u05d1\u05d5\u05d5\u05e9\u05d9\u05e0\u05d2\u05d8\u05d5\u05df \u05d4\u05e2\u05e8\u05d1",
+    "curr": "Important meeting in Washington this evening",
+    "expected_category": "translation_artifact",
+    "note": "Hebrew → English swap."
+  },
+  {
+    "id": "genuine_edit_major_rewrite",
+    "prev": "Today is going to be a great day",
+    "curr": "Actually today turned out to be a terrible disaster",
+    "expected_category": "genuine_edit",
+    "note": "Substantive, same-language rewrite."
+  },
+  {
+    "id": "genuine_edit_sentiment_flip",
+    "prev": "The plan is excellent and will succeed",
+    "curr": "The plan is awful and will fail miserably",
+    "expected_category": "genuine_edit",
+    "note": "Polarity-flipping edit — must not be classified as artifact."
+  },
+  {
+    "id": "null_prev",
+    "prev": null,
+    "curr": "Something",
+    "expected_category": "genuine_edit",
+    "note": "Missing prev short-circuits to genuine_edit."
+  },
+  {
+    "id": "null_curr",
+    "prev": "Something",
+    "curr": null,
+    "expected_category": "genuine_edit",
+    "note": "Missing curr short-circuits to genuine_edit."
+  }
+]
