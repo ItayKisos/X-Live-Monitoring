@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0a0a"/><stop offset="1" stop-color="#18181b"/>
+    </linearGradient>
+    <filter id="s2" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="640" height="460" fill="url(#bg2)"/>
+  <text x="320" y="48" text-anchor="middle" fill="#fafafa" font-size="24" font-weight="800">Stack</text>
+
+  <!-- Scrape -->
+  <text x="44" y="106" fill="#34d399" font-size="14" font-weight="800">Scrape</text>
+  <g filter="url(#s2)">
+    <rect x="150" y="86" width="120" height="32" rx="16" fill="#052e2b" stroke="#34d399"/>
+    <rect x="284" y="86" width="120" height="32" rx="16" fill="#052e2b" stroke="#34d399"/>
+  </g>
+  <text x="210" y="107" text-anchor="middle" fill="#a7f3d0" font-size="13" font-weight="600">Python</text>
+  <text x="344" y="107" text-anchor="middle" fill="#a7f3d0" font-size="13" font-weight="600">Selenium</text>
+
+  <!-- Data -->
+  <text x="44" y="166" fill="#818cf8" font-size="14" font-weight="800">Data</text>
+  <g filter="url(#s2)">
+    <rect x="150" y="146" width="110" height="32" rx="16" fill="#1e1b4b" stroke="#818cf8"/>
+    <rect x="274" y="146" width="100" height="32" rx="16" fill="#1e1b4b" stroke="#818cf8"/>
+  </g>
+  <text x="205" y="167" text-anchor="middle" fill="#c7d2fe" font-size="13" font-weight="600">MySQL 8</text>
+  <text x="324" y="167" text-anchor="middle" fill="#c7d2fe" font-size="13" font-weight="600">Docker</text>
+
+  <!-- API -->
+  <text x="44" y="226" fill="#c084fc" font-size="14" font-weight="800">API</text>
+  <g filter="url(#s2)">
+    <rect x="150" y="206" width="110" height="32" rx="16" fill="#3b0764" stroke="#c084fc"/>
+    <rect x="274" y="206" width="110" height="32" rx="16" fill="#3b0764" stroke="#c084fc"/>
+  </g>
+  <text x="205" y="227" text-anchor="middle" fill="#e9d5ff" font-size="13" font-weight="600">FastAPI</text>
+  <text x="329" y="227" text-anchor="middle" fill="#e9d5ff" font-size="13" font-weight="600">Uvicorn</text>
+
+  <!-- UI -->
+  <text x="44" y="286" fill="#fbbf24" font-size="14" font-weight="800">UI</text>
+  <g filter="url(#s2)">
+    <rect x="150" y="266" width="100" height="32" rx="16" fill="#451a03" stroke="#fbbf24"/>
+    <rect x="264" y="266" width="90" height="32" rx="16" fill="#451a03" stroke="#fbbf24"/>
+    <rect x="368" y="266" width="100" height="32" rx="16" fill="#451a03" stroke="#fbbf24"/>
+  </g>
+  <text x="200" y="287" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="600">Next.js</text>
+  <text x="309" y="287" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="600">React</text>
+  <text x="418" y="287" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="600">Tailwind</text>
+
+  <!-- ML -->
+  <text x="44" y="346" fill="#fb7185" font-size="14" font-weight="800">ML</text>
+  <g filter="url(#s2)">
+    <rect x="150" y="326" width="150" height="32" rx="16" fill="#4c0519" stroke="#fb7185"/>
+    <rect x="314" y="326" width="120" height="32" rx="16" fill="#4c0519" stroke="#fb7185"/>
+    <rect x="448" y="326" width="130" height="32" rx="16" fill="#4c0519" stroke="#fb7185"/>
+  </g>
+  <text x="225" y="347" text-anchor="middle" fill="#fecdd3" font-size="12" font-weight="600">pysentimiento</text>
+  <text x="374" y="347" text-anchor="middle" fill="#fecdd3" font-size="13" font-weight="600">XLM-R</text>
+  <text x="513" y="347" text-anchor="middle" fill="#fecdd3" font-size="12" font-weight="600">scikit-learn</text>
+</svg>

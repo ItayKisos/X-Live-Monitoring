@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" font-family="ui-sans-serif, system-ui, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="50%" r="70%">
+      <stop offset="0" stop-color="#18181b"/><stop offset="1" stop-color="#0a0a0a"/>
+    </radialGradient>
+    <filter id="s3" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="560" height="560" fill="url(#bg3)"/>
+  <text x="280" y="46" text-anchor="middle" fill="#fafafa" font-size="24" font-weight="800">5 Domains</text>
+
+  <!-- spokes -->
+  <g stroke="#3f3f46" stroke-width="1.5">
+    <line x1="280" y1="300" x2="280" y2="130"/>
+    <line x1="280" y1="300" x2="442" y2="240"/>
+    <line x1="280" y1="300" x2="380" y2="432"/>
+    <line x1="280" y1="300" x2="180" y2="432"/>
+    <line x1="280" y1="300" x2="118" y2="240"/>
+  </g>
+
+  <!-- Politics: landmark/columns icon -->
+  <g transform="translate(280 130)">
+    <circle r="52" fill="#1f1108" stroke="#fb923c" stroke-width="2.5" filter="url(#s3)"/>
+    <g transform="translate(-16 -20)" stroke="#fdba74" stroke-width="2" fill="none" stroke-linecap="round"><path d="M2 12 L16 2 L30 12"/><line x1="5" y1="14" x2="5" y2="26"/><line x1="13" y1="14" x2="13" y2="26"/><line x1="19" y1="14" x2="19" y2="26"/><line x1="27" y1="14" x2="27" y2="26"/><line x1="1" y1="28" x2="31" y2="28"/></g>
+    <text y="34" text-anchor="middle" fill="#fdba74" font-size="13" font-weight="700">Politics</text>
+  </g>
+  <!-- Sports: ball/circle icon -->
+  <g transform="translate(442 240)">
+    <circle r="52" fill="#04201a" stroke="#2dd4bf" stroke-width="2.5" filter="url(#s3)"/>
+    <g transform="translate(0 -10)" stroke="#5eead4" stroke-width="2" fill="none"><circle r="14"/><path d="M0 -14 V 14 M-14 0 H 14 M-10 -10 L10 10 M-10 10 L10 -10"/></g>
+    <text y="34" text-anchor="middle" fill="#5eead4" font-size="13" font-weight="700">Sports</text>
+  </g>
+  <!-- Technology: chip icon -->
+  <g transform="translate(380 432)">
+    <circle r="52" fill="#06182b" stroke="#38bdf8" stroke-width="2.5" filter="url(#s3)"/>
+    <g transform="translate(-14 -24)" stroke="#7dd3fc" stroke-width="2" fill="none"><rect x="6" y="6" width="16" height="16" rx="2"/><line x1="11" y1="0" x2="11" y2="6"/><line x1="17" y1="0" x2="17" y2="6"/><line x1="11" y1="22" x2="11" y2="28"/><line x1="17" y1="22" x2="17" y2="28"/><line x1="0" y1="11" x2="6" y2="11"/><line x1="0" y1="17" x2="6" y2="17"/><line x1="22" y1="11" x2="28" y2="11"/><line x1="22" y1="17" x2="28" y2="17"/></g>
+    <text y="32" text-anchor="middle" fill="#7dd3fc" font-size="13" font-weight="700">Tech</text>
+  </g>
+  <!-- Health: heart/pulse icon -->
+  <g transform="translate(180 432)">
+    <circle r="52" fill="#0a2417" stroke="#4ade80" stroke-width="2.5" filter="url(#s3)"/>
+    <g transform="translate(-15 -22)" stroke="#86efac" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M15 26 C 2 16 2 6 9 6 C 13 6 15 9 15 9 C 15 9 17 6 21 6 C 28 6 28 16 15 26 Z"/><path d="M4 15 H 10 L12 11 L15 19 L17 15 H 26" stroke="#0a2417" stroke-width="2.5"/></g>
+    <text y="34" text-anchor="middle" fill="#86efac" font-size="13" font-weight="700">Health</text>
+  </g>
+  <!-- Economy: chart/coin icon -->
+  <g transform="translate(118 240)">
+    <circle r="52" fill="#241006" stroke="#facc15" stroke-width="2.5" filter="url(#s3)"/>
+    <g transform="translate(-14 -22)" stroke="#fde047" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M2 26 L10 16 L16 20 L28 4"/><path d="M22 4 H 28 V 10"/></g>
+    <text y="32" text-anchor="middle" fill="#fde047" font-size="12" font-weight="700">Economy</text>
+  </g>
+
+  <!-- hub -->
+  <circle cx="280" cy="300" r="46" fill="#000" stroke="#52525b" stroke-width="2"/>
+  <text x="280" y="294" text-anchor="middle" fill="#fafafa" font-size="30" font-weight="900">X</text>
+  <text x="280" y="316" text-anchor="middle" fill="#a1a1aa" font-size="12">48 #tags</text>
+</svg>
